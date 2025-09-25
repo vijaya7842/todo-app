@@ -1,0 +1,19 @@
+.login-yellow-card {
+          background-color: #FFF2CC;
+          border-top-left-radius: 4rem;
+          border-top-right-radius: 4rem;
+          display: flex;
+          flex-grow: 0;
+        }
+        @media (min-width: 768px) {
+          .login-yellow-card {
+            flex-grow: 1;
+            border-top-left-radius: 10rem;
+            border-bottom-left-radius: 10rem;
+            border-top-right-radius: 0;
+            border-bottom-right-radius: 0;
+          }
+          .col-md-6 {
+            min-height: 100vh;
+          }
+        }
